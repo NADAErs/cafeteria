@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas & Grãos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand" href="#">
+            <img src="imgs/logo.png" alt="Logo Notas & Grãos">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#lojas">Lojas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>
+            CAFÉ QUENTE.<br>
+            IDEIAS FRESCAS.<br>
+            MUITO TRABALHO.
+        </h1>
+    </div>
+</section>
+
+
+<section id="sobre" class="cafune-section py-5 d-flex align-items-center">
+    <div class="container">
+        <div class="row align-items-center justify-content-center text-center text-lg-start">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h2 class="cafune-title">Café com História e Sabor</h2>
+
+                <p class="cafune-text">
+                    No Notas e Grãos, cada grão de café é uma história de cuidado e paixão que se traduz em uma experiência única em cada xícara. Há mais de uma década, Notas e Grãos vem se destacando no cenário do café, oferecendo não apenas um produto de qualidade, mas um ambiente acolhedor e vibrante. A cafeteria é um convite para relaxar e apreciar um bom café em um espaço que combina música, iluminação aconchegante e um serviço atencioso.
+                </p>
+                <p class="cafune-text">
+                    Reconhecida por sua excelência e atenção aos detalhes, a Notas e Grãos expandiu sua paixão pelo café, contando hoje com múltiplas unidades espalhadas pela cidade, incluindo lojas e quiosques.
+                </p>
+            </div>
+
+            <div class="col-lg-5 text-center">
+                <img src="imgs/segundaparte.png" alt="Torrefação de café" class="cafune-img img-fluid rounded shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="lojas" class="lojas-section text-center">
+    <div class="container">
+        <h1>LOJAS</h1>
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-lg-3 col-md-6">
+                <div class="store-card">
+                    <div class="store-content">
+                        <h3>Città America</h3>
+                        <p>Av. das Américas, 700</p>
+                        <p>Loja 115K</p>
+                        <p>Barra da Tijuca</p>
+                        <p>Rio de Janeiro - RJ</p>
+                        <p>7:30 às 20hrs</p>
+                        <strong>(21) 2132-8260</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="store-card">
+                    <div class="store-content">
+                        <h3>CEO Corporate</h3>
+                        <p>Av. João Cabral de</p>
+                        <p>Melo Neto, 850</p>
+                        <p>Loja B1</p>
+                        <p>Barra da Tijuca</p>
+                        <p>Rio de Janeiro - RJ</p>
+                        <p>7:30 às 20hrs</p>
+                        <strong>(21) 4105-1609</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="store-card">
+                    <div class="store-content">
+                        <h3>BNDES</h3>
+                        <p>Jardins do prédio</p>
+                        <p>BNDES Av. República</p>
+                        <p>do Chile, 100</p>
+                        <p>Centro</p>
+                        <p>Rio de Janeiro - RJ</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="store-card">
+                    <div class="store-content">
+                        <h3>VALE</h3>
+                        <p>Edifício Torre Oscar</p>
+                        <p>Niemeyer</p>
+                        <p>Praia de Botafogo,</p>
+                        <p>186 Botafogo</p>
+                        <p>Rio de Janeiro - RJ</p>
+                        <br>
+                        <em>*Somente para<br>funcionários.</em>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div id="contato" class="container-fluid2">
+    <div class="row h-100">
+
+        <div class="col-md-6 left-section">
+            <div class="form-container">
+                <h2>CONTATO</h2>
+                <form>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" class="form-control" placeholder="">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="">
+                        </div>
+                    </div>
+
+                    <label for="assunto">Assunto</label>
+                    <input type="text" id="assunto" class="form-control" placeholder="">
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" class="form-control" rows="4" placeholder=""></textarea>
+
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-custom">Enviar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-md-6 right-section"></div>
+
+    </div>
+</div>
+
+
+<footer>
+    <div class="footer-text">
+        Desenvolvido por <strong>Rafael Nadae</strong> ©
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden; /* remove barra horizontal */
+
+}
+
+/* Navbar */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    background: transparent !important;
+    padding: 15px 0;
+}
+
+.navbar-brand img {
+    max-height: 60px;
+    transition: transform 0.3s ease;
+}
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f8d17a !important;
+}
+
+/* Botão hamburguer customizado */
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    height: 100vh;
+    background: url('../imgs/banner1.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: white;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.6);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    padding-left: 5%;
+    max-width: 700px;
+    animation: fadeInUp 1.5s ease;
+}
+
+.hero-text h1 {
+    font-weight: 800;
+    font-size: 3rem;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsividade */
+@media (max-width: 991px) {
+    .navbar-nav {
+        background: rgba(0,0,0,0.85);
+        padding: 20px;
+        border-radius: 10px;
+    }
+    .navbar-nav .nav-link {
+        margin: 10px 0;
+        font-size: 1rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    .navbar-brand img {
+        max-height: 45px;
+    }
+}
+
+
+
+
+
+
+
+
+.cafune-section {
+    background-color: #d8741c; /* fundo laranja */
+    color: white;
+    min-height: 90vh; /* ocupa quase toda a tela */
+}
+
+.cafune-title {
+    font-weight: 800;
+    font-size: 2.5rem;
+    margin-bottom: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cafune-text {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    margin-bottom: 1.2rem;
+}
+
+.cafune-img {
+    max-width: 400px; /* controla o tamanho da imagem */
+    transition: transform 0.2s ease;
+}
+
+.cafune-img:hover {
+    transform: scale(1.00); /* efeito de zoom sutil */
+}
+
+/* Responsividade */
+@media (max-width: 991px) {
+    .cafune-text {
+        text-align: justify;
+    }
+    .cafune-title {
+        font-size: 2rem;
+    }
+    .cafune-img {
+        max-width: 340px; /* menor em mobile */
+    }
+}
+
+@media (max-width: 576px) {
+    .cafune-title {
+        font-size: 1.7rem;
+    }
+    .cafune-text {
+        font-size: 1rem;
+    }
+}
+
+
+/* Estilos da Seção Principal */
+.lojas-section {
+    background-color: #5c3504; /* Cor laranja-escuro */
+    padding: 5rem 0;
+    color: #fff;
+}
+
+.lojas-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    letter-spacing: 0.2rem;
+    margin-bottom: 3rem;
+}
+
+/* Estilos dos Cartões de Loja */
+.store-card {
+    background-image: url('https://images.unsplash.com/photo-1541167716964-b5b63b4b5d2c?q=80&w=1974&auto=format&fit=crop'); /* Imagem de fundo de cafeteria */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 2rem;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.store-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Overlay escuro para a leitura */
+    z-index: 1;
+}
+
+.store-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.store-content h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.store-content p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.store-content strong {
+    font-size: 1.1rem;
+    display: block;
+    margin-top: 1rem;
+}
+
+.store-content em {
+    font-style: italic;
+    font-size: 0.8rem;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 991.98px) {
+    .store-card {
+        margin-bottom: 2rem;
+    }
+}
+
+
+
+.lojas-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../imgs/banner2.png');
+    background-size: cover;
+    background-position: center;
+    padding: 5rem 0;
+    color: #fff;
+}
+
+.lojas-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    letter-spacing: 0.2rem;
+    margin-bottom: 3rem;
+}
+
+/* Estilos dos Cartões de Loja com fundo preto transparente */
+.store-card {
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo preto semi-transparente */
+    padding: 2rem;
+    border-radius: 10px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.store-content {
+    color: #fff;
+}
+
+.store-content h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.store-content p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.store-content strong {
+    font-size: 1.1rem;
+    display: block;
+    margin-top: 1rem;
+}
+
+.store-content em {
+    font-style: italic;
+    font-size: 0.8rem;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 991.98px) {
+    .store-card {
+        margin-bottom: 2rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+body {
+    overflow: auto;
+    scrollbar-width: none; /* Firefox */
+}
+body::-webkit-scrollbar {
+    display: none; /* Chrome, Edge e Safari */
+}
+
+
+
+.left-section {
+    background-color: #1c1c1c;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.form-container h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+label {
+    color: #f58220;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #f58220;
+    border-radius: 0;
+    color: #f58220;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    padding-left: 0;
+}
+
+.form-control:focus {
+    background-color: transparent;
+    box-shadow: none;
+    border-color: #ff9933;
+}
+
+/* Botão minimalista laranja */
+.btn-custom {
+    background-color: #f58220;
+    color: #fff;
+    font-size: 1rem;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #d96c14;
+    transform: scale(1.02);
+}
+
+.right-section {
+    background: url('../imgs/cafezn.png') no-repeat center center;
+    background-size: cover;
+}
+
+@media (max-width: 768px) {
+    .container-fluid {
+        height: auto;
+    }
+    .right-section {
+        height: 300px;
+    }
+}
+
+
+
+
+
+
+
+footer { background-color: #e1821c; /* fundo laranja */ color: #fff; text-align: center; padding: 30px 20px; } .footer-logo img { max-height: 60px; /* ajuste conforme necessário */ margin-bottom: 15px; } .footer-text { font-size: 0.9rem; }
+
+
+
